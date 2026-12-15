@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="NATZZ TOOLS — TikTok tools in one place.">
+  <title>NATZZ TOOLS — All Your TikTok Tools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NATZZ TOOLS home"><span class="brand-mark">N</span><span>NATZZ<span class="muted-brand"> TOOLS</span></span></a>
+    <nav><a href="#tools">Tools</a><a href="#about">About</a></nav>
+    <span class="status"><i></i> MULTIMEDIA TOOLKIT</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> YOUR CREATIVE WORKSPACE</div>
+      <h1>All Your TikTok Tools<br>in <span>One Place.</span></h1>
+      <p>Temukan preset, lihat informasi video, dan olah audio dari konten yang memang boleh kamu gunakan.</p>
+      <a class="hero-cta" href="#tools">Explore tools <span>↘</span></a>
+      <div class="hero-orb"><div class="orb-core">N<span>.</span></div><div class="orb-ring ring-a"></div><div class="orb-ring ring-b"></div><div class="orb-dot"></div></div>
+    </section>
+
+    <section id="tools" class="tools-section">
+      <div class="section-heading"><div><div class="eyebrow">WORK SMARTER</div><h2>Choose your tool<span>.</span></h2></div><span class="section-count">01 / 03</span></div>
+      <div class="tool-grid">
+        <button class="tool-card active" data-tool="preset">
+          <span class="tool-icon">✳</span><span class="tool-number">01</span><strong>Preset Finder</strong><span class="tool-desc">Cari referensi preset Alight Motion dari video TikTok.</span><span class="tool-arrow">↗</span>
+        </button>
+        <button class="tool-card" data-tool="video">
+          <span class="tool-icon">▷</span><span class="tool-number">02</span><strong>Video Downloader</strong><span class="tool-desc">Proses video melalui provider yang punya izin.</span><span class="tool-arrow">↗</span>
+        </button>
+        <button class="tool-card" data-tool="mp3">
+          <span class="tool-icon">♫</span><span class="tool-number">03</span><strong>MP3 Downloader</strong><span class="tool-desc">Ekstrak audio yang boleh digunakan ke format MP3.</span><span class="tool-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="workspace-head"><div><div class="eyebrow">TOOL WORKSPACE</div><h2 id="workspaceTitle">TikTok Preset Finder</h2></div><span class="live-pill"><i></i> READY</span></div>
+      <div class="input-panel">
+        <label for="tiktokUrl">TIKTOK VIDEO LINK</label>
+        <div class="url-input-wrap"><span class="link-symbol">↗</span><input id="tiktokUrl" type="url" placeholder="Paste your TikTok link here..." autocomplete="url"><button id="clearBtn" class="clear-btn" type="button" title="Hapus link">×</button></div>
+        <div class="input-bottom"><span>Pastikan link berasal dari TikTok.</span><span id="urlState">0 / 2000</span></div>
+        <div id="qualityRow" class="quality-row hidden"><label for="quality">AUDIO QUALITY</label><select id="quality"><option value="128">128 kbps</option><option value="192" selected>192 kbps</option><option value="320">320 kbps</option></select></div>
+        <button id="processBtn" class="process-btn" type="button"><span id="processText">Find related presets</span><span>→</span></button>
+      </div>
+      <div id="result" class="result-panel" aria-live="polite"><div class="empty-icon">✧</div><strong>Your results will appear here</strong><p>Tempel link TikTok untuk mulai menggunakan tools.</p></div>
+      <div class="history-wrap"><div class="history-head"><span>RECENT ACTIVITY</span><button id="clearHistory" type="button">Clear history</button></div><div id="history" class="history-list"><span class="history-empty">Belum ada aktivitas.</span></div></div>
+    </section>
+
+    <section id="about" class="about-section"><div class="about-mark">N.</div><div><div class="eyebrow">ABOUT NATZZ TOOLS</div><h2>Tools that keep<br>your workflow <span>moving.</span></h2><p>NATZZ TOOLS adalah workspace multimedia sederhana untuk membantu kreator menemukan referensi preset dan mengolah media yang penggunaannya telah diizinkan. Privasi tetap jadi prioritas: link diproses saat diminta dan tidak disimpan sebagai koleksi video.</p></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">N</span><span>NATZZ<span class="muted-brand"> TOOLS</span></span></a><span>Made with passion by <b>Natzz.</b></span><span class="copyright">© 2026 NATZZ TOOLS</span></footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
